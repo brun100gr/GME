@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+*.png
+*.pdf
+__pycache__
